@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Timer!</title>
+    <style>
+        #countdown ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+        }
+        #countdown ul li{
+            background-color: var(--white);
+            color: black;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            min-width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="controls">
+        <div class="input_grp">
+            <button id="theme">Dark Mode</button>
+            <input type="date" id="dateInput">
+            <input type="time" id="timeInput">
+            <button id="startbutton">Start</button>
+        </div>
+    </div>
+    <div class="displayTimer">
+        <h2 id="headline">Counting to the event...</h2>
+        <div id="countdown">
+            <ul>
+            <li><span id="days">00</span>Days</li>
+            <li><span id="hours">00</span>Hours</li>
+            <li><span id="minutes">00</span>Minutes</li>
+            <li><span id="Seconds">00</span>Seconds</li>  
+        </ul>
+        </div>
+    </div>  
+</body>
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,81 @@
+:root{
+    --primarycolor: rgb(136, 207, 191);
+    --secondarycolor: rgb(25, 116, 95);
+    --textcolor: #5d5d5d;
+    --white: #ffffff;
+    body.dark-mode{
+    --primarycolor: rgb(25, 116, 95);
+    --secondarycolor: rgb(124, 214, 193);
+    --textcolor: #5d5d5d;
+    --white: #ffffff;
+    }
+}
+body{
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: var(--primarycolor);
+    color: var(--textcolor);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.controls{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background-color: var(--white);
+    border: 2px;
+    border-radius: 10px;
+    box-shadow: 0 4px 5px rgb(44, 41, 41);   
+}
+.input_grp{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+}
+
+button{
+    background-color: var(--secondarycolor);
+    color: var(--white);
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{
+    background-color: var(--primarycolor);
+}
+
+input, button{
+    padding: 10px;
+    border: 2px solid var(--secondarycolor);
+    border-radius: 5px;
+    outline: none;
+}
+.displayTimer{
+    text-align: center;
+}
+
+#countdown ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+}
+
+#countdown ul li{
+    background-color: var(--white);
+    color: black;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-width: 100px;
+}
+#countdown span{
+    display: block;
+    font-size: 2.5rem;
+    font-family: bold;
+    margin-bottom: 5px;
+}
